@@ -1,0 +1,16 @@
+[PlankDockPreferences]
+CurrentWorkspaceOnly=false
+IconSize=48
+HideMode=1
+UnhideDelay=0
+Monitor=-1
+DockItems=thunar.dockitem;;firefox.dockitem;;xfce4-terminal.dockitem;;gnome-software.dockitem;;xfce4-settings-manager.dockitem
+Position=3
+Offset=0
+Theme=Transparent
+Alignment=3
+ItemsAlignment=3
+LockItems=false
+PanelMode=false
+ZoomEnabled=true
+ZoomPercent=150

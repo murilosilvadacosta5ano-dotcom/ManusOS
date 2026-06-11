@@ -1,0 +1,8 @@
+# Build output
+build/
+*.iso
+
+# Temp files
+*.tmp
+*.log
+__pycache__/

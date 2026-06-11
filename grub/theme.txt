@@ -1,0 +1,36 @@
+# ManusOS GRUB Theme
+title-text: "ManusOS"
+title-font: "Noto Sans Bold 24"
+title-color: "#89b4fa"
+desktop-color: "#1e1e2e"
+message-font: "Noto Sans Regular 12"
+message-color: "#cdd6f4"
+terminal-font: "Noto Sans Mono Regular 14"
+
++ boot_menu {
+    left = 25%
+    top = 30%
+    width = 50%
+    height = 50%
+    item_font = "Noto Sans Regular 16"
+    item_color = "#cdd6f4"
+    selected_item_font = "Noto Sans Bold 16"
+    selected_item_color = "#89b4fa"
+    item_height = 30
+    item_padding = 10
+    item_spacing = 5
+}
+
++ progress_bar {
+    id = "__timeout__"
+    left = 25%
+    top = 85%
+    width = 50%
+    height = 10
+    show_text = true
+    font = "Noto Sans Regular 10"
+    text_color = "#a6adc8"
+    fg_color = "#89b4fa"
+    bg_color = "#313244"
+    border_color = "#45475a"
+}

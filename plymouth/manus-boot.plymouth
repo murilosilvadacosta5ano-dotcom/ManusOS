@@ -1,0 +1,8 @@
+[Plymouth Theme]
+Name=ManusOS Boot
+Description=ManusOS animated boot splash
+ModuleName=script
+
+[script]
+ImageDir=/usr/share/plymouth/themes/manus-boot
+ScriptFile=/usr/share/plymouth/themes/manus-boot/manus-boot.script
