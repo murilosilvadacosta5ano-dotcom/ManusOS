@@ -40,7 +40,6 @@ apt-get install -y -qq \
     plymouth \
     plymouth-themes \
     casper \
-    lupin-casper \
     discover \
     laptop-detect \
     os-prober \
